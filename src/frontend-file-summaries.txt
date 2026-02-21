@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component rendering the men's barbershop website with navigation, hero, services, gallery, contact sections, and footer (booking section removed).",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation bar with smooth scroll functionality for Home, Services, Gallery, and Contact sections, rebranded for Light Look Smart Barbershop.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section showcasing men's grooming services with updated tagline, barbershop branding, and CTAs for exploring services and contacting the shop (booking removed).",
+  "frontend/src/components/Services.tsx": "Services section displaying three men's grooming offerings (classic cuts & fades, beard grooming & shaves, hair & scalp treatments) with male-focused descriptions and barbering terminology.",
+  "frontend/src/components/Booking.tsx": "Booking information section showing salon hours, contact methods, and call-to-action for scheduling appointments.",
+  "frontend/src/components/Gallery.tsx": "Gallery section with clickable image grid showcasing salon work, featuring dialog modals for full-size image viewing.",
+  "frontend/src/components/Contact.tsx": "Contact section displaying location, phone, email, hours, and social media links with messaging focused on walk-ins and availability rather than booking.",
+  "frontend/src/components/Footer.tsx": "Footer component with Light Look Smart Barbershop branding, copyright notice, and attribution link to caffeine.ai with UTM tracking.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring elegant warm neutrals and rose gold accent colors for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom theme including Playfair Display serif font, elegant color palette, and refined design tokens.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for future React Query hooks when backend functionality is added."
+}

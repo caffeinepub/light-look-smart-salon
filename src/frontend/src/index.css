@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Elegant neutral base with warm undertones */
+        --background: 0.98 0.005 40;
+        --foreground: 0.20 0.015 40;
+        
+        /* Card surfaces */
+        --card: 1 0 0;
+        --card-foreground: 0.20 0.015 40;
+        
+        /* Popover */
+        --popover: 1 0 0;
+        --popover-foreground: 0.20 0.015 40;
+        
+        /* Primary - Deep charcoal with warm undertone */
+        --primary: 0.25 0.020 40;
+        --primary-foreground: 0.98 0.005 40;
+        
+        /* Secondary - Soft warm gray */
+        --secondary: 0.94 0.008 40;
+        --secondary-foreground: 0.25 0.020 40;
+        
+        /* Muted - Light warm gray */
+        --muted: 0.96 0.006 40;
+        --muted-foreground: 0.50 0.012 40;
+        
+        /* Accent - Rose gold */
+        --accent: 0.72 0.12 35;
+        --accent-foreground: 0.98 0.005 40;
+        
+        /* Destructive */
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        
+        /* Borders and inputs */
+        --border: 0.90 0.008 40;
+        --input: 0.90 0.008 40;
+        --ring: 0.72 0.12 35;
+        
+        /* Charts */
+        --chart-1: 0.72 0.12 35;
+        --chart-2: 0.65 0.10 50;
+        --chart-3: 0.55 0.08 200;
+        --chart-4: 0.70 0.15 320;
+        --chart-5: 0.60 0.12 280;
+        
+        /* Sidebar */
+        --sidebar: 0.98 0.005 40;
+        --sidebar-foreground: 0.20 0.015 40;
+        --sidebar-primary: 0.25 0.020 40;
+        --sidebar-primary-foreground: 0.98 0.005 40;
+        --sidebar-accent: 0.94 0.008 40;
+        --sidebar-accent-foreground: 0.25 0.020 40;
+        --sidebar-border: 0.90 0.008 40;
+        --sidebar-ring: 0.72 0.12 35;
+    }
+
+    .dark {
+        /* Dark mode - Deep charcoal with warm undertones */
+        --background: 0.18 0.015 40;
+        --foreground: 0.95 0.005 40;
+        
+        /* Card surfaces */
+        --card: 0.22 0.018 40;
+        --card-foreground: 0.95 0.005 40;
+        
+        /* Popover */
+        --popover: 0.22 0.018 40;
+        --popover-foreground: 0.95 0.005 40;
+        
+        /* Primary - Light warm tone */
+        --primary: 0.92 0.008 40;
+        --primary-foreground: 0.22 0.018 40;
+        
+        /* Secondary - Medium warm gray */
+        --secondary: 0.30 0.020 40;
+        --secondary-foreground: 0.95 0.005 40;
+        
+        /* Muted - Dark warm gray */
+        --muted: 0.28 0.018 40;
+        --muted-foreground: 0.65 0.010 40;
+        
+        /* Accent - Brighter rose gold for dark mode */
+        --accent: 0.75 0.14 35;
+        --accent-foreground: 0.18 0.015 40;
+        
+        /* Destructive */
+        --destructive: 0.65 0.22 27;
+        --destructive-foreground: 0.95 0.005 40;
+        
+        /* Borders and inputs */
+        --border: 0.35 0.020 40;
+        --input: 0.35 0.020 40;
+        --ring: 0.75 0.14 35;
+        
+        /* Charts */
+        --chart-1: 0.75 0.14 35;
+        --chart-2: 0.68 0.12 50;
+        --chart-3: 0.58 0.10 200;
+        --chart-4: 0.73 0.17 320;
+        --chart-5: 0.63 0.14 280;
+        
+        /* Sidebar */
+        --sidebar: 0.22 0.018 40;
+        --sidebar-foreground: 0.95 0.005 40;
+        --sidebar-primary: 0.75 0.14 35;
+        --sidebar-primary-foreground: 0.18 0.015 40;
+        --sidebar-accent: 0.30 0.020 40;
+        --sidebar-accent-foreground: 0.95 0.005 40;
+        --sidebar-border: 0.35 0.020 40;
+        --sidebar-ring: 0.75 0.14 35;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    /* Smooth scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+}

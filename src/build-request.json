@@ -1,0 +1,95 @@
+{
+  "kind": "build_request",
+  "title": "Rebrand salon website for men's services only and remove booking functionality",
+  "projectName": "Men's Salon Showcase",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update all website copy, service descriptions, and taglines to explicitly target men as the primary clientele, emphasizing men's grooming, styling, and barbering services",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "only for men"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section tagline and description references men's grooming or barbering",
+        "Services section descriptions are tailored to men's hair services",
+        "All pronouns and language throughout the site address a male audience"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Remove the Booking section component entirely from the website, eliminating all appointment scheduling information and calls-to-action",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "not for booking"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Booking component is no longer rendered in App.tsx",
+        "Navigation menu does not include 'Booking' link",
+        "Hero section call-to-action buttons do not reference booking or scheduling",
+        "Contact section focuses on location and hours without booking prompts"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Update the services section to showcase men-specific offerings such as classic cuts, beard grooming, hot towel shaves, fades, and modern styling techniques",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "only for men"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Service cards display men's grooming services with appropriate descriptions",
+        "Service titles reflect barbering and men's styling terminology"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Update navigation structure to remove the Booking section link and adjust smooth scrolling targets accordingly",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "not for booking"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation menu contains only Home, Services, Gallery, and Contact links",
+        "All navigation links scroll to correct sections",
+        "Mobile menu reflects the updated navigation structure"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify backend/main.mo as no backend functionality is required",
+    "Do not edit immutable paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui",
+    "Preserve existing visual design system and styling approach"
+  ],
+  "nonGoals": [
+    "Adding any booking or appointment scheduling functionality",
+    "Creating backend logic for reservations or calendar management",
+    "Adding form submission or contact form features",
+    "Targeting female clientele or unisex services"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
